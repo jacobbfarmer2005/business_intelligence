@@ -12,3 +12,11 @@ Data Acquisition \& Transformation, Data Visualization \& Communication, and Exp
 * R
 * RStudio
 * Git
+  
+## **Skills Used in the Final Project**
+* RStudio
+* Git
+* Tableau
+* Data Scraping
+* APIs
+* Claude Code
